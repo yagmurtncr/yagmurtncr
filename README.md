@@ -8,6 +8,16 @@
   <a href="mailto:y.tuncer1004@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
+<p align="center"><b>English</b> · <a href="README.tr.md">Türkçe</a></p>
+
+---
+
+### 👋 In plain words
+
+I build AI that understands **Turkish speech and text**, with a special focus on **health**. My projects turn doctors' dictation into text, explain lab reports without patient data leaving the hospital, spot fake videos, and forecast how many people will ride Istanbul's metro tomorrow. Each repository has a short "What is this?" section and simple pictures, so anyone can see what it does in a minute.
+
+![What I build, at a glance](docs/images/project_map_en.svg)
+
 ---
 
 ### 👩‍💻 About Me
@@ -42,6 +52,9 @@ and Docker.
 |---------|-------------|
 | **[turkmedstt](https://github.com/yagmurtncr/turkmedstt)** | Turkish medical ASR (TÜBİTAK 2209-A). Two-stage LoRA fine-tuned Whisper Large V3 — **−34.7% WER, −58.6% CER** vs. base; 20-model benchmark + HF leaderboard/demo |
 | **[TurnTurk-GPT](https://huggingface.co/tugrulbayrak/TurnTurk-Gpt)** | Co-author · First Turkish word-level end-of-turn prediction model for voice agents — TurnGPT on Turkish GPT-2, synthetic pre-training + real fine-tuning ([arXiv:2610.42010](https://arxiv.org/abs/2610.42010)) |
+| **[kdho](https://github.com/yagmurtncr/kdho)** | A fairer error score for Turkish ASR — weighs meaning-changing mistakes (like a dropped negation) more than tiny suffix slips |
+| **[istanbul-transit-demand](https://github.com/yagmurtncr/istanbul-transit-demand)** | Hour-by-hour ridership forecasts for Istanbul public transport from 701.7M rows of open data — [live demo](https://huggingface.co/spaces/yagmurtuncer/istanbul-transit-demand) |
+| **[secure-clinical-llm](https://github.com/yagmurtncr/secure-clinical-llm)** | Explains lab reports with an LLM while patient data stays inside the hospital network |
 | **[multimodal-deepfake-detection](https://github.com/yagmurtncr/multimodal-deepfake-detection)** | Multi-task deepfake detection on FakeAVCeleb — Xception + Wav2Vec 2.0 + lip-sync via late fusion (any-AUC **0.9994**) |
 | **[privacy-preserving-medical-llm](https://github.com/yagmurtncr/privacy-preserving-medical-llm)** | Secure medical LLM for cardiovascular risk — Llama 3.1 8B, split learning, AES-256-GCM / RSA-4096, JWT, audit logging |
 | **[Speech-to-Text-Api](https://github.com/yagmurtncr/Speech-to-Text-Api)** | Enterprise ASR API — WhisperX / NeMo / Parakeet, diarization, emotion, Kafka + MongoDB + Elasticsearch |
