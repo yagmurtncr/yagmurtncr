@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" width="1000" height="360" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="1000" height="360" rx="16" fill="#ffffff" stroke="#e5e5e5"/>
+<text x="24" y="42" font-size="22" font-weight="700" fill="#191919">What I build, at a glance</text>
+<text x="24" y="66" font-size="13" fill="#666666">Each box is a theme; the names are repositories you can open.</text>
+<rect x="20" y="86" width="228" height="256" rx="12" fill="#eaf2fd" stroke="#257de0" stroke-width="1.5"/>
+<text x="36" y="116" font-size="16" font-weight="700" fill="#257de0">Speech</text>
+<text x="36" y="148" font-size="13" font-weight="700" fill="#191919">turkmedstt</text>
+<text x="36" y="166" font-size="12" fill="#555555">Turkish medical speech-to-text</text>
+<text x="36" y="198" font-size="13" font-weight="700" fill="#191919">kdho</text>
+<text x="36" y="216" font-size="12" fill="#555555">a fairer error score for Turkish ASR</text>
+<text x="36" y="248" font-size="13" font-weight="700" fill="#191919">Speech-to-Text-Api</text>
+<text x="36" y="266" font-size="12" fill="#555555">transcripts with speakers, mood</text>
+<text x="36" y="298" font-size="11.5" font-weight="700" fill="#191919">AI-Powered-Meeting-Analyst</text>
+<text x="36" y="316" font-size="12" fill="#555555">meeting reports, fully local</text>
+<rect x="264" y="86" width="228" height="256" rx="12" fill="#e9f8f4" stroke="#00b894" stroke-width="1.5"/>
+<text x="280" y="116" font-size="16" font-weight="700" fill="#00b894">Turkish language</text>
+<text x="280" y="148" font-size="13" font-weight="700" fill="#191919">TurnTurk-GPT</text>
+<text x="280" y="166" font-size="12" fill="#555555">knows when someone has finished</text>
+<text x="280" y="198" font-size="13" font-weight="700" fill="#191919">Ner-Ai-Project</text>
+<text x="280" y="216" font-size="12" fill="#555555">finds names, IDs, phone numbers</text>
+<text x="280" y="248" font-size="13" font-weight="700" fill="#191919">AcoSemantic-TR</text>
+<text x="280" y="266" font-size="12" fill="#555555">words vs. tone of voice</text>
+<rect x="508" y="86" width="228" height="256" rx="12" fill="#fff1ea" stroke="#f47230" stroke-width="1.5"/>
+<text x="524" y="116" font-size="16" font-weight="700" fill="#f47230">Health AI</text>
+<text x="524" y="148" font-size="13" font-weight="700" fill="#191919">secure-clinical-llm</text>
+<text x="524" y="166" font-size="12" fill="#555555">explains lab reports privately</text>
+<text x="524" y="198" font-size="11.5" font-weight="700" fill="#191919">multimodal-deepfake-detection</text>
+<text x="524" y="216" font-size="12" fill="#555555">spots fake video and voice</text>
+<text x="524" y="248" font-size="13" font-weight="700" fill="#191919">MediGuard-ESP32</text>
+<text x="524" y="266" font-size="12" fill="#555555">smart medicine reminder</text>
+<rect x="752" y="86" width="228" height="256" rx="12" fill="#f2ecfe" stroke="#8a5cf6" stroke-width="1.5"/>
+<text x="768" y="116" font-size="16" font-weight="700" fill="#8a5cf6">Data &amp; vision</text>
+<text x="768" y="148" font-size="13" font-weight="700" fill="#191919">istanbul-transit-demand</text>
+<text x="768" y="166" font-size="12" fill="#555555">forecasts Istanbul ridership</text>
+<text x="768" y="198" font-size="11.5" font-weight="700" fill="#191919">ecommerce-review-data-platform</text>
+<text x="768" y="216" font-size="12" fill="#555555">review data pipeline</text>
+<text x="768" y="248" font-size="13" font-weight="700" fill="#191919">Car-Park-Project</text>
+<text x="768" y="266" font-size="12" fill="#555555">counts free parking spots</text>
+</svg>
